@@ -21,6 +21,20 @@
 
 Require independent authorization before financial or stock effects. Lock the approved revision, reject stale requests and correct posted effects through a linked reversal.
 
+## V2 activity · UC-M18.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Billing clerk"]) --> S0["Select billable sources"]
+    S0 --> S1["Validate tax"]
+    S1 --> S2["Finalize invoice number"]
+    S2 --> S3["Post journal"]
+    S3 --> S4["Open receivable"]
+    S4 --> R(["Review outcome M18.06-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `sales.sales_invoice`.

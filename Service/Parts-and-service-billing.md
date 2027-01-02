@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M29.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Service technician"]) --> S0["Record labour and parts"]
+    S0 --> S1["Apply coverage"]
+    S1 --> S2["Review charges"]
+    S2 --> S3["Obtain acceptance"]
+    S3 --> S4["Invoice uncovered work"]
+    S4 --> R(["Review outcome M29.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `service.service_job`.

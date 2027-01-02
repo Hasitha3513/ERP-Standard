@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M24.08
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Transport officer"]) --> S0["Agree carrier rate"]
+    S0 --> S1["Verify completed trip"]
+    S1 --> S2["Compute freight"]
+    S2 --> S3["Match carrier bill"]
+    S3 --> S4["Release payable"]
+    S4 --> R(["Review outcome M24.08-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `transport.freight_contract`.

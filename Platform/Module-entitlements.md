@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M01.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Subscription administrator"]) --> S0["Select plan revision"]
+    S0 --> S1["Resolve included modules"]
+    S1 --> S2["Set quotas"]
+    S2 --> S3["Activate grants"]
+    S3 --> R(["Review outcome M01.02-A"])
+```
+
 ## Permissions
 
 Scope — Provider metadata for the selected tenant only. Permission prefix — `platform.entitlement`.

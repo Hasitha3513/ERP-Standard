@@ -17,6 +17,19 @@
 
 **Business rule** — Bypassing storage does not bypass receipt, quality or issue controls.
 
+## V2 activity · UC-M23.07
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Dock planner"]) --> S0["Match inbound goods to waiting orders"]
+    S0 --> S1["Check inspection release"]
+    S1 --> S2["Scan direct staging"]
+    S2 --> S3["Confirm dispatch"]
+    S3 --> R(["Review outcome M23.07-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `warehouse.cross_dock`.

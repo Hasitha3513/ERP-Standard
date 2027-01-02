@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M25.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Maintenance planner"]) --> S0["Define time or usage interval"]
+    S0 --> S1["Evaluate earliest trigger"]
+    S1 --> S2["Generate job"]
+    S2 --> S3["Reset on verified service"]
+    S3 --> R(["Review outcome M25.02-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `maintenance.service_plan`.

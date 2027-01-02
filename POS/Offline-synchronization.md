@@ -21,6 +21,20 @@
 
 The operator maintains settings or investigates exceptions. Only the authenticated service writes machine events. Approvals apply to controlled changes and recovery actions.
 
+## V2 activity · UC-M19.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Store operator"]) --> S0["Cache signed price revision"]
+    S0 --> S1["Queue device transactions"]
+    S1 --> S2["Reconnect"]
+    S2 --> S3["Deduplicate"]
+    S3 --> S4["Resolve conflicts"]
+    S4 --> R(["Review outcome M19.06-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `pos.pos_device`.

@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M32.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["BI analyst"]) --> S0["Define business meaning"]
+    S0 --> S1["Select authorized sources"]
+    S1 --> S2["Compare totals"]
+    S2 --> S3["Publish version"]
+    S3 --> R(["Review outcome M32.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `reporting.metric`.

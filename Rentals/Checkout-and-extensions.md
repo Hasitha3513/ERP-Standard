@@ -18,6 +18,20 @@
 
 **Business rule** — An extension requires a fresh availability check and customer acceptance of any revised fee.
 
+## V2 activity · UC-M36.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Rental agent"]) --> S0["Verify recipient"]
+    S0 --> S1["Capture condition and meter"]
+    S1 --> S2["Record handover"]
+    S2 --> S3["Assess extension"]
+    S3 --> S4["Update return date"]
+    S4 --> R(["Review outcome M36.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `rentals.rental_dispatch`.

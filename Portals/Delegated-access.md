@@ -18,6 +18,20 @@
 
 **Business rule** — Require exactly one represented party or employment per mandate. Never infer access from an email domain.
 
+## V2 activity · UC-M37.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Access coordinator"]) --> S0["Verify identity"]
+    S0 --> S1["Verify party or employee relationship"]
+    S1 --> S2["Limit actions and expiry"]
+    S2 --> S3["Review access"]
+    S3 --> S4["Revoke"]
+    S4 --> R(["Review outcome M37.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `portals.portal_mandate`.

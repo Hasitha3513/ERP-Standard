@@ -18,6 +18,20 @@
 
 **Business rule** — A risk estimate is not authority to increase the approved contract.
 
+## V2 activity · UC-M28.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Project planner"]) --> S0["Register risk"]
+    S0 --> S1["Quantify exposure"]
+    S1 --> S2["Assign mitigation"]
+    S2 --> S3["Review milestone consequences"]
+    S3 --> S4["Close with evidence"]
+    S4 --> R(["Review outcome M28.06-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `projects.project_risk`.

@@ -17,6 +17,19 @@
 
 **Business rule** — Completing one work order cannot lift a shared equipment restriction.
 
+## V2 activity · UC-M25.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Maintenance planner"]) --> S0["Group jobs into downtime window"]
+    S0 --> S1["Check parts and dependencies"]
+    S1 --> S2["Coordinate outage"]
+    S2 --> S3["Obtain verified handback"]
+    S3 --> R(["Review outcome M25.05-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `maintenance.shutdown`.

@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M08.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["GL accountant"]) --> S0["Design account hierarchy"]
+    S0 --> S1["Assign posting profiles"]
+    S1 --> S2["Simulate sample journals"]
+    S2 --> S3["Activate"]
+    S3 --> R(["Review outcome M08.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `accounts.gl_account`.

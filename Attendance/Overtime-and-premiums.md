@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M15.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Shift supervisor"]) --> S0["Request extra hours"]
+    S0 --> S1["Confirm actual work"]
+    S1 --> S2["Split premium periods"]
+    S2 --> S3["Approve payroll inputs"]
+    S3 --> R(["Review outcome M15.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `attendance.overtime`.

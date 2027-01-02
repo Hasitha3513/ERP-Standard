@@ -17,6 +17,19 @@
 
 **Business rule** — A revised forecast must not overwrite authorized spending limits or replace actuals.
 
+## V2 activity · UC-M11.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Budget analyst"]) --> S0["Freeze actual months"]
+    S0 --> S1["Revise future drivers"]
+    S1 --> S2["Compare scenarios"]
+    S2 --> S3["Approve management outlook"]
+    S3 --> R(["Review outcome M11.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `budgeting.forecast_round`.

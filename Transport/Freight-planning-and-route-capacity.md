@@ -18,6 +18,20 @@
 
 **Business rule** — Test load after each stop, including collections and returns. A feasible starting load may become overloaded.
 
+## V2 activity · UC-M24.10
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Route planner"]) --> S0["Combine pickups and drop-offs"]
+    S0 --> S1["Calculate each leg load"]
+    S1 --> S2["Validate time windows"]
+    S2 --> S3["Reassign excess"]
+    S3 --> S4["Publish trip"]
+    S4 --> R(["Review outcome M24.10-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `transport.load_plan`.

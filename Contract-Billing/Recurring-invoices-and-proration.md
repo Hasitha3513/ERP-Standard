@@ -18,6 +18,20 @@
 
 **Business rule** — One active charge per contract component and service interval. Replays return the issued reference.
 
+## V2 activity · UC-M38.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Billing officer"]) --> S0["Select due contracts"]
+    S0 --> S1["Exclude pauses"]
+    S1 --> S2["Preview fees and tax"]
+    S2 --> S3["Approve invoice run"]
+    S3 --> S4["Link Sales invoice"]
+    S4 --> R(["Review outcome M38.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `contract_billing.billing_cycle`.

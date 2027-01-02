@@ -21,6 +21,21 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M29.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Service agent"]) --> S0["Log issue"]
+    S0 --> S1["Classify severity"]
+    S1 --> S2["Start response timer"]
+    S2 --> S3["Escalate breach"]
+    S3 --> D{"Remedy verified?"}
+    D -->|Yes| Y(["Resolve"])
+    D -->|No| N(["Reopen"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `service.ticket`.

@@ -20,6 +20,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M15.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Leave administrator"]) --> S0["Allocate entitlement"]
+    S0 --> S1["Accrue service credit"]
+    S1 --> S2["Apply usage"]
+    S2 --> D{"Eligible for carry forward?"}
+    D -->|Yes| Y(["Carry allowed balance"])
+    D -->|No| N(["Expire ineligible balance"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `attendance.leave_account`.

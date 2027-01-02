@@ -18,6 +18,20 @@
 
 **Business rule** — Route bank changes to independent verification. Keep salary, grievance and medical details out of manager queues.
 
+## V2 activity · UC-M37.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Employee"]) --> S0["Verify own employment"]
+    S0 --> S1["View released documents"]
+    S1 --> S2["Request correction or leave"]
+    S2 --> S3["Route to owner"]
+    S3 --> S4["Notify employee"]
+    S4 --> R(["Review outcome M37.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `portals.staff_request`.

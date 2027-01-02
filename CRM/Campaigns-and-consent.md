@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M17.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Marketing officer"]) --> S0["Select segment"]
+    S0 --> S1["Check purpose and consent"]
+    S1 --> S2["Release campaign"]
+    S2 --> S3["Record responses"]
+    S3 --> R(["Review outcome M17.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `crm.campaign`.

@@ -17,6 +17,19 @@
 
 **Business rule** — Keep approved supply distinct from unconstrained demand and financial targets.
 
+## V2 activity · UC-M35.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Supply planner"]) --> S0["Consume forecast with firm orders"]
+    S0 --> S1["Compare feasible supply"]
+    S1 --> S2["Evaluate overtime and purchasing"]
+    S2 --> S3["Agree constrained plan"]
+    S3 --> R(["Review outcome M35.02-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `planning.planning_cycle`.

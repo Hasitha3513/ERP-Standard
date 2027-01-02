@@ -1,5 +1,7 @@
 # M15 · Time and leave
 
+[Mind map and use cases](#process-map) · [E2E journeys](../V2/README.md)
+
 [ERP index](../README.md) · [Common requirements](../Design/Rules.md)
 
 **Responsible roles** — Roster planner / supervisor
@@ -38,3 +40,37 @@ A 22:00–06:00 shift with a 30 minute unpaid break yields 450 worked minutes be
 | M15.05 | [Leave balances and accruals](Leave-balances-and-accruals.md) | `leave_account`, `leave_movement` | Leave administrator → HR manager |
 | M15.06 | [Leave requests and absence](Leave-requests-and-absence.md) | `leave_request`, `leave_day` | Employee → Line manager |
 | M15.07 | [Shift swaps and coverage](Shift-swaps-and-coverage.md) | `shift_swap`, `swap_decision` | Roster coordinator → Shift supervisor |
+
+## Process map
+
+[All journeys](../V2/README.md) · [Diagram guide](../V2/Model-Guide.md)
+
+```mermaid
+mindmap
+  root((Attendance))
+    M15.01 Shifts and rosters
+    M15.02 Clock imports
+    M15.03 Timesheets and corrections
+    M15.04 Overtime and premiums
+    M15.05 Leave balances and accruals
+    M15.06 Leave requests and absence
+    M15.07 Shift swaps and coverage
+```
+
+### Related end-to-end journeys
+
+- [55 · Hire to retire](../V2/55-Hire-to-retire.md)
+
+### Use cases
+
+Each row links to the full workflow, decision rule, permissions, data definitions and acceptance checks. The last column identifies the final workflow action. A held case remains open.
+
+| Use case | Operator → reviewer | Starting action | Final action |
+|---|---|---|---|
+| [UC-M15.01 · Shifts and rosters](Shifts-and-rosters.md) | Roster planner → Shift supervisor | Define shift and breaks | Publish roster |
+| [UC-M15.02 · Clock imports](Clock-imports.md) | Timekeeper → Attendance supervisor | Validate device | Queue unmatched events |
+| [UC-M15.03 · Timesheets and corrections](Timesheets-and-corrections.md) | Timekeeper → Shift supervisor | Pair punches | Freeze totals |
+| [UC-M15.04 · Overtime and premiums](Overtime-and-premiums.md) | Shift supervisor → Department head | Request extra hours | Approve payroll inputs |
+| [UC-M15.05 · Leave balances and accruals](Leave-balances-and-accruals.md) | Leave administrator → HR manager | Allocate entitlement | Expire or carry forward |
+| [UC-M15.06 · Leave requests and absence](Leave-requests-and-absence.md) | Employee → Line manager | Request time off | Apply or release reservation |
+| [UC-M15.07 · Shift swaps and coverage](Shift-swaps-and-coverage.md) | Roster coordinator → Shift supervisor | Request exchange | Publish roster change |

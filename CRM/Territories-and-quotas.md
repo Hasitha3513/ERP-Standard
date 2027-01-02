@@ -18,6 +18,20 @@
 
 **Business rule** — Ownership changes must not rewrite historical attribution without reviewed corrections.
 
+## V2 activity · UC-M17.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Sales planner"]) --> S0["Group accounts"]
+    S0 --> S1["Assign coverage"]
+    S1 --> S2["Agree quotas"]
+    S2 --> S3["Resolve shared accounts"]
+    S3 --> S4["Review attainment"]
+    S4 --> R(["Review outcome M17.05-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `crm.territory`.

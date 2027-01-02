@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M04.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Workflow coordinator"]) --> S0["Start business clock"]
+    S0 --> S1["Send reminder"]
+    S1 --> S2["Escalate overdue task"]
+    S2 --> S3["Record resolution"]
+    S3 --> R(["Review outcome M04.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and permitted organizational scope. Permission prefix — `workflow.escalation_rule`.

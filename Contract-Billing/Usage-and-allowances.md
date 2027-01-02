@@ -18,6 +18,20 @@
 
 **Business rule** — A late reading enters a reviewed adjustment after close. Reject repeated event IDs for the same meter.
 
+## V2 activity · UC-M38.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Usage analyst"]) --> S0["Collect verified readings"]
+    S0 --> S1["Remove duplicates"]
+    S1 --> S2["Check period boundaries"]
+    S2 --> S3["Apply allowance"]
+    S3 --> S4["Freeze total"]
+    S4 --> R(["Review outcome M38.02-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `contract_billing.usage_period`.

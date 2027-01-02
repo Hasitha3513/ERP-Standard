@@ -21,6 +21,21 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M27.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Inspector"]) --> S0["Hold lot"]
+    S0 --> S1["Draw samples"]
+    S1 --> S2["Enter results"]
+    S2 --> S3["Assess limits"]
+    S3 --> D{"All mandatory tests passed?"}
+    D -->|Yes| Y(["Release"])
+    D -->|No| N(["Quarantine"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `quality.inspection`.

@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M30.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Trade coordinator"]) --> S0["Collect commercial evidence"]
+    S0 --> S1["Verify classification"]
+    S1 --> S2["Submit declaration"]
+    S2 --> S3["Record assessed charges"]
+    S3 --> S4["Confirm clearance"]
+    S4 --> R(["Review outcome M30.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `trade.customs_entry`.

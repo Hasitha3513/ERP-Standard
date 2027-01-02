@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M21.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Receiving officer"]) --> S0["Scan delivery"]
+    S0 --> S1["Count quantities"]
+    S1 --> S2["Inspect goods"]
+    S2 --> S3["Post accepted stock"]
+    S3 --> S4["Track shortages"]
+    S4 --> R(["Review outcome M21.06-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `procurement.goods_receipt`.

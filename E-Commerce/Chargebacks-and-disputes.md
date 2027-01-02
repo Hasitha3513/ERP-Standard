@@ -18,6 +18,20 @@
 
 **Business rule** — Do not refund a disputed amount twice. Track processor fees separately.
 
+## V2 activity · UC-M20.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Payment analyst"]) --> S0["Receive provider case"]
+    S0 --> S1["Verify previous refunds"]
+    S1 --> S2["Gather delivery evidence"]
+    S2 --> S3["Submit response"]
+    S3 --> S4["Settle outcome"]
+    S4 --> R(["Review outcome M20.06-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `e_commerce.chargeback`.

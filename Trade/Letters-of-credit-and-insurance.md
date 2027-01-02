@@ -20,6 +20,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M30.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Trade finance officer"]) --> S0["Arrange cover or bank facility"]
+    S0 --> S1["Verify conditions"]
+    S1 --> S2["Present documents"]
+    S2 --> D{"Extension approved?"}
+    D -->|Yes| Y(["Renew"])
+    D -->|No| N(["Review settlement"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `trade.trade_facility`.

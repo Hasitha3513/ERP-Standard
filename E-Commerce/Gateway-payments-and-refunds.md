@@ -21,6 +21,20 @@
 
 The operator maintains settings or investigates exceptions. Only the authenticated service writes machine events. Approvals apply to controlled changes and recovery actions.
 
+## V2 activity · UC-M20.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Payment operator"]) --> S0["Create payment intent"]
+    S0 --> S1["Verify callback"]
+    S1 --> S2["Capture funds"]
+    S2 --> S3["Process refund"]
+    S3 --> S4["Reconcile"]
+    S4 --> R(["Review outcome M20.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `e_commerce.gateway_payment`.

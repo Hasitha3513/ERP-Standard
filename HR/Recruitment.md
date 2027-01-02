@@ -21,6 +21,21 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M14.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Recruiter"]) --> S0["Register candidate"]
+    S0 --> S1["Match vacancy"]
+    S1 --> S2["Shortlist"]
+    S2 --> S3["Interview"]
+    S3 --> D{"Selection approved?"}
+    D -->|Yes| Y(["Select"])
+    D -->|No| N(["Decline"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `hr.candidate`.

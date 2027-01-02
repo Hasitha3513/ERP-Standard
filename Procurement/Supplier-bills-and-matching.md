@@ -21,6 +21,20 @@
 
 Require independent authorization before financial or stock effects. Lock the approved revision, reject stale requests and correct posted effects through a linked reversal.
 
+## V2 activity · UC-M21.08
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["AP clerk"]) --> S0["Capture supplier invoice"]
+    S0 --> S1["Check duplicates"]
+    S1 --> S2["Match order and acceptance"]
+    S2 --> S3["Hold differences"]
+    S3 --> S4["Post approved bill"]
+    S4 --> R(["Review outcome M21.08-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `procurement.supplier_bill`.

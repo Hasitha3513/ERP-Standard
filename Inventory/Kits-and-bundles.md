@@ -17,6 +17,19 @@
 
 **Business rule** — Choose one stock deduction method per kit. Prohibit circular bundles.
 
+## V2 activity · UC-M22.09
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Product planner"]) --> S0["Define sellable bundle"]
+    S0 --> S1["Check component availability"]
+    S1 --> S2["Assemble or explode on sale"]
+    S2 --> S3["Process component returns"]
+    S3 --> R(["Review outcome M22.09-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `inventory.kit_definition`.

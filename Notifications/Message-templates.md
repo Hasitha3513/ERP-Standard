@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M06.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Communications editor"]) --> S0["Define event"]
+    S0 --> S1["Translate content"]
+    S1 --> S2["Test substitutions"]
+    S2 --> S3["Publish"]
+    S3 --> R(["Review outcome M06.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and permitted organizational scope. Permission prefix — `notifications.message_template`.

@@ -18,6 +18,20 @@
 
 **Business rule** — A missing scan alone cannot trigger disposal. Deduplicate repeat scans.
 
+## V2 activity · UC-M12.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Asset verifier"]) --> S0["Freeze expected register"]
+    S0 --> S1["Scan tags"]
+    S1 --> S2["Compare location and custody"]
+    S2 --> S3["Investigate missing items"]
+    S3 --> S4["Approve corrections"]
+    S4 --> R(["Review outcome M12.06-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `assets.asset_survey`.

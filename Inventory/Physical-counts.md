@@ -21,6 +21,20 @@
 
 Require independent authorization before financial or stock effects. Lock the approved revision, reject stale requests and correct posted effects through a linked reversal.
 
+## V2 activity · UC-M22.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Count officer"]) --> S0["Freeze snapshot"]
+    S0 --> S1["Assign blind counts"]
+    S1 --> S2["Reconcile intervening moves"]
+    S2 --> S3["Recount"]
+    S3 --> S4["Post variance"]
+    S4 --> R(["Review outcome M22.06-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `inventory.stock_count`.

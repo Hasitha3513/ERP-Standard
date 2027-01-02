@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M24.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Assigned driver"]) --> S0["Confirm arrival"]
+    S0 --> S1["Capture quantities and signature"]
+    S1 --> S2["Queue offline evidence"]
+    S2 --> S3["Sync"]
+    S3 --> S4["Route returns"]
+    S4 --> R(["Review outcome M24.05-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `transport.delivery_stop`.

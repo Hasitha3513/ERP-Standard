@@ -18,6 +18,20 @@
 
 **Business rule** — Record price changes as dated amendments. Do not change the ERP provider subscription.
 
+## V2 activity · UC-M38.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Contract officer"]) --> S0["Capture signed terms"]
+    S0 --> S1["Assign service periods"]
+    S1 --> S2["Establish charges"]
+    S2 --> S3["Confirm renewal conditions"]
+    S3 --> S4["Activate"]
+    S4 --> R(["Review outcome M38.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `contract_billing.customer_contract`.

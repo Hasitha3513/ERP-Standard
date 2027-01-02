@@ -17,6 +17,19 @@
 
 **Business rule** — Require one source type per option and avoid adding the same buffer to MRP and reorder logic.
 
+## V2 activity · UC-M35.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Supply planner"]) --> S0["Review lead times"]
+    S0 --> S1["Choose buffer and replenishment source"]
+    S1 --> S2["Apply order multiples"]
+    S2 --> S3["Publish policy"]
+    S3 --> R(["Review outcome M35.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `planning.supply_policy`.

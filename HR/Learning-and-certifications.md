@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M14.10
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Training officer"]) --> S0["Identify skill gap"]
+    S0 --> S1["Enrol staff"]
+    S1 --> S2["Verify completion"]
+    S2 --> S3["Issue record"]
+    S3 --> S4["Schedule renewal"]
+    S4 --> R(["Review outcome M14.10-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `hr.course`.

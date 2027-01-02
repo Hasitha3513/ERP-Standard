@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M08.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["GL accountant"]) --> S0["Freeze open foreign balances"]
+    S0 --> S1["Apply closing quote"]
+    S1 --> S2["Review gains and losses"]
+    S2 --> S3["Post adjustment"]
+    S3 --> R(["Review outcome M08.06-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `accounts.revaluation`.

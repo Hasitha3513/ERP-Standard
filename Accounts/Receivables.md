@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M08.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["AR officer"]) --> S0["Open customer balance"]
+    S0 --> S1["Match receipt"]
+    S1 --> S2["Apply credit"]
+    S2 --> S3["Age remaining amount"]
+    S3 --> S4["Resolve disputes"]
+    S4 --> R(["Review outcome M08.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `accounts.receivable`.

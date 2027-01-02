@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M23.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Packer"]) --> S0["Verify picked quantity"]
+    S0 --> S1["Pack and weigh"]
+    S1 --> S2["Print label"]
+    S2 --> S3["Seal"]
+    S3 --> S4["Scan handover"]
+    S4 --> R(["Review outcome M23.05-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `warehouse.package`.

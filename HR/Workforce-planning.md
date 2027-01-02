@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M14.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["HR planner"]) --> S0["Forecast staffing"]
+    S0 --> S1["Compare filled positions"]
+    S1 --> S2["Request funded vacancies"]
+    S2 --> S3["Release openings"]
+    S3 --> R(["Review outcome M14.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `hr.position`.

@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M10.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Reconciliation officer"]) --> S0["Import statement"]
+    S0 --> S1["Verify totals"]
+    S1 --> S2["Suggest matches"]
+    S2 --> S3["Resolve exceptions"]
+    S3 --> S4["Sign reconciliation"]
+    S4 --> R(["Review outcome M10.05-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `treasury.statement`.

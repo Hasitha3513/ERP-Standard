@@ -17,6 +17,19 @@
 
 **Business rule** — Each reviewed item must identify exactly one role assignment or service grant. Review combined access including temporary cover and service identities. Unanswered reviews require escalation.
 
+## V2 activity · UC-M02.07
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Access analyst"]) --> S0["Snapshot active grants"]
+    S0 --> S1["Detect orphaned and incompatible rights"]
+    S1 --> S2["Collect owner decisions"]
+    S2 --> S3["Revoke and verify"]
+    S3 --> R(["Review outcome M02.07-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant, narrowed to the organizational scope of the source record. Permission prefix — `identity.access_campaign`.

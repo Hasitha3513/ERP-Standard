@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M02.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Security administrator"]) --> S0["Define duties"]
+    S0 --> S1["Select resource actions"]
+    S1 --> S2["Check incompatible pairs"]
+    S2 --> S3["Publish role"]
+    S3 --> R(["Review outcome M02.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and permitted organizational scope. Permission prefix — `identity.access_role`.

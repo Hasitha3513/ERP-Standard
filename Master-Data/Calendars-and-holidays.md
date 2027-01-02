@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M03.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["HR planner"]) --> S0["Set weekly pattern"]
+    S0 --> S1["Import holidays"]
+    S1 --> S2["Review exceptions"]
+    S2 --> S3["Publish working days"]
+    S3 --> R(["Review outcome M03.06-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and permitted organizational scope. Permission prefix — `master_data.calendar`.

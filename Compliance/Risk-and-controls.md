@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M31.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Risk analyst"]) --> S0["Identify risk"]
+    S0 --> S1["Score exposure"]
+    S1 --> S2["Assign mitigating controls"]
+    S2 --> S3["Reassess residual risk"]
+    S3 --> R(["Review outcome M31.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `compliance.risk`.

@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M08.08
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["GL accountant"]) --> S0["Reconcile subledgers"]
+    S0 --> S1["Review exceptions"]
+    S1 --> S2["Produce financial statements"]
+    S2 --> S3["Lock period"]
+    S3 --> S4["Archive report versions"]
+    S4 --> R(["Review outcome M08.08-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `accounts.fiscal_period`.

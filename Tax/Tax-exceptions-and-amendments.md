@@ -18,6 +18,20 @@
 
 **Business rule** — Do not silently change filed schedules. Require current Sri Lanka source review for the relevant period.
 
+## V2 activity · UC-M09.07
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Tax analyst"]) --> S0["Investigate inconsistent classification"]
+    S0 --> S1["Quantify difference"]
+    S1 --> S2["Determine affected period"]
+    S2 --> S3["Review correction"]
+    S3 --> S4["Record acceptance"]
+    S4 --> R(["Review outcome M09.07-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `tax.tax_exception`.

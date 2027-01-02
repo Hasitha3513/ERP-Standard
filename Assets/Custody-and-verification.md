@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M12.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Asset custodian"]) --> S0["Request transfer"]
+    S0 --> S1["Scan tag"]
+    S1 --> S2["Obtain handover confirmation"]
+    S2 --> S3["Update custody"]
+    S3 --> S4["Verify condition"]
+    S4 --> R(["Review outcome M12.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `assets.asset_transfer`.

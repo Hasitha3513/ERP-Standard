@@ -18,6 +18,20 @@
 
 **Business rule** — Prevent circular redistribution. A zero total driver requires a new approved basis.
 
+## V2 activity · UC-M08.12
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Cost accountant"]) --> S0["Identify indirect pool"]
+    S0 --> S1["Verify driver"]
+    S1 --> S2["Preview shares"]
+    S2 --> S3["Distribute residual"]
+    S3 --> S4["Reconcile to source"]
+    S4 --> R(["Review outcome M08.12-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `accounts.allocation_run`.

@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M30.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Trade coordinator"]) --> S0["Book shipment"]
+    S0 --> S1["Confirm packing"]
+    S1 --> S2["Track departure and arrival"]
+    S2 --> S3["Record release"]
+    S3 --> S4["Close file"]
+    S4 --> R(["Review outcome M30.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `trade.shipment`.

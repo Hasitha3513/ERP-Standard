@@ -18,6 +18,20 @@
 
 **Business rule** — Restoration time and missing data are separate tests. Include tenant isolation in recovery evidence.
 
+## V2 activity · UC-M31.07
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Continuity coordinator"]) --> S0["Rank critical services"]
+    S0 --> S1["Define fallback and recovery targets"]
+    S1 --> S2["Rehearse outage"]
+    S2 --> S3["Reconcile restored work"]
+    S3 --> S4["Assign improvements"]
+    S4 --> R(["Review outcome M31.07-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `compliance.continuity_plan`.

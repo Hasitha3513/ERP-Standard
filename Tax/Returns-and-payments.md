@@ -21,6 +21,20 @@
 
 Require independent authorization before financial or stock effects. Lock the approved revision, reject stale requests and correct posted effects through a linked reversal.
 
+## V2 activity · UC-M09.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Tax preparer"]) --> S0["Compile schedules"]
+    S0 --> S1["Reconcile ledger"]
+    S1 --> S2["Authorize return"]
+    S2 --> S3["File"]
+    S3 --> S4["Record receipt and payment"]
+    S4 --> R(["Review outcome M09.06-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `tax.tax_return`.

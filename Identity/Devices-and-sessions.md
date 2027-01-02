@@ -20,6 +20,20 @@
 
 The operator maintains settings or investigates exceptions. Only the authenticated service writes machine events. Approvals apply to controlled changes and recovery actions.
 
+## V2 activity · UC-M02.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Session administrator"]) --> S0["Verify device"]
+    S0 --> S1["Issue scoped session"]
+    S1 --> S2["Rotate session"]
+    S2 --> D{"Revoked early?"}
+    D -->|Yes| Y(["End session now"])
+    D -->|No| N(["Expire at deadline"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and permitted organizational scope. Permission prefix — `identity.user_session`.

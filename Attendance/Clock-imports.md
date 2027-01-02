@@ -21,6 +21,20 @@
 
 The operator maintains settings or investigates exceptions. Only the authenticated service writes machine events. Approvals apply to controlled changes and recovery actions.
 
+## V2 activity · UC-M15.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Timekeeper"]) --> S0["Validate device"]
+    S0 --> S1["Map employee reference"]
+    S1 --> S2["Normalize event time"]
+    S2 --> S3["Deduplicate"]
+    S3 --> S4["Queue unmatched events"]
+    S4 --> R(["Review outcome M15.02-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `attendance.clock_device`.

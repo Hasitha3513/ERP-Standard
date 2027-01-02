@@ -18,6 +18,20 @@
 
 **Business rule** — Fallback cannot bypass consent or send sensitive content to an unverified address.
 
+## V2 activity · UC-M06.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Communications officer"]) --> S0["Classify notice"]
+    S0 --> S1["Resolve permitted channels"]
+    S1 --> S2["Wait for evidence"]
+    S2 --> S3["Escalate undelivered notices"]
+    S3 --> S4["Reconcile outcomes"]
+    S4 --> R(["Review outcome M06.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant, narrowed to the organizational scope of the source record. Permission prefix — `notifications.notice_policy`.

@@ -17,6 +17,19 @@
 
 **Business rule** — An expiry reminder is not release evidence. Keep contingent exposure separate from cash transfers.
 
+## V2 activity · UC-M10.09
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Treasury officer"]) --> S0["Record facility terms"]
+    S0 --> S1["Reserve approved exposure"]
+    S1 --> S2["Monitor expiry"]
+    S2 --> S3["Verify claim, extension or release"]
+    S3 --> R(["Review outcome M10.09-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `treasury.bank_guarantee`.

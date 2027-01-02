@@ -18,6 +18,20 @@
 
 **Business rule** — Provider credits cannot modify customer trading ledgers or affect unrelated tenant subscriptions.
 
+## V2 activity · UC-M07.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Provider billing analyst"]) --> S0["Register tenant dispute"]
+    S0 --> S1["Separate contested fee"]
+    S1 --> S2["Reconstruct usage"]
+    S2 --> S3["Decide adjustment"]
+    S3 --> S4["Reconcile collection"]
+    S4 --> R(["Review outcome M07.05-A"])
+```
+
 ## Permissions
 
 Scope — Provider metadata for the target tenant only. Permission prefix — `billing.provider_dispute`.

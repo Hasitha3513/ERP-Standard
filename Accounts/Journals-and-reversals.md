@@ -20,6 +20,20 @@
 
 Require independent authorization before financial or stock effects. Lock the approved revision, reject stale requests and correct posted effects through a linked reversal.
 
+## V2 activity · UC-M08.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["GL accountant"]) --> S0["Import or enter lines"]
+    S0 --> S1["Validate account and period"]
+    S1 --> S2["Approve balanced batch"]
+    S2 --> D{"Correcting a posted batch?"}
+    D -->|Yes| Y(["Post linked reversal"])
+    D -->|No| N(["Post authorized journal"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `accounts.journal`.

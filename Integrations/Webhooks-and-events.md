@@ -21,6 +21,20 @@
 
 The operator maintains settings or investigates exceptions. Only the authenticated service writes machine events. Approvals apply to controlled changes and recovery actions.
 
+## V2 activity · UC-M33.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Integration developer"]) --> S0["Register approved endpoint"]
+    S0 --> S1["Verify ownership"]
+    S1 --> S2["Publish event"]
+    S2 --> S3["Record acknowledgement"]
+    S3 --> S4["Retry transient errors"]
+    S4 --> R(["Review outcome M33.02-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and permitted organizational scope. Permission prefix — `integrations.webhook`.

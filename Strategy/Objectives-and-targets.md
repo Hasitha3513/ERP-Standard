@@ -17,6 +17,19 @@
 
 **Business rule** — A metric revision must preserve the baseline definition or disclose the break in comparability.
 
+## V2 activity · UC-M39.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Strategy analyst"]) --> S0["Define outcome"]
+    S0 --> S1["Agree baseline and measure"]
+    S1 --> S2["Assign target"]
+    S2 --> S3["Review progress"]
+    S3 --> R(["Review outcome M39.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `strategy.objective`.

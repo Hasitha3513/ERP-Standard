@@ -20,6 +20,19 @@
 
 Require independent authorization before financial or stock effects. Lock the approved revision, reject stale requests and correct posted effects through a linked reversal.
 
+## V2 activity · UC-M16.09
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Payroll officer"]) --> S0["Consolidate liabilities"]
+    S0 --> S1["Validate submission file"]
+    S1 --> S2["Approve payment"]
+    S2 --> S3["Match acknowledgement"]
+    S3 --> R(["Review outcome M16.09-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `payroll.remittance`.

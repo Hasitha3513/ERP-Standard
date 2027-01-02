@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M24.07
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Assigned driver"]) --> S0["Confirm collectible invoice"]
+    S0 --> S1["Issue receipt"]
+    S1 --> S2["Record cash"]
+    S2 --> S3["Obtain cashier handover"]
+    S3 --> S4["Investigate shortage"]
+    S4 --> R(["Review outcome M24.07-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `transport.cod_sheet`.

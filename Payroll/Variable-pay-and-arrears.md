@@ -20,6 +20,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M16.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Payroll officer"]) --> S0["Load commissions and overtime"]
+    S0 --> S1["Compare frozen history"]
+    S1 --> S2["Compute delta"]
+    S2 --> D{"Separate run approved?"}
+    D -->|Yes| Y(["Use off-cycle run"])
+    D -->|No| N(["Queue next authorized run"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `payroll.pay_adjustment`.

@@ -17,6 +17,19 @@
 
 **Business rule** — Retirement stops new sales on the agreed date while preserving returns, service and document history.
 
+## V2 activity · UC-M34.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Product manager"]) --> S0["Select markets and channels"]
+    S0 --> S1["Check price, quality and supply"]
+    S1 --> S2["Publish launch or phase-out"]
+    S2 --> S3["Review residual commitments"]
+    S3 --> R(["Review outcome M34.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `product_lifecycle.product_transition`.

@@ -18,6 +18,20 @@
 
 **Business rule** — Require one cash channel. A receipt match confirms the same AR allocation and cannot post a second receipt.
 
+## V2 activity · UC-M10.08
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Cash application officer"]) --> S0["Identify receipt"]
+    S0 --> S1["Check duplicates"]
+    S1 --> S2["Match payer"]
+    S2 --> S3["Allocate across balances"]
+    S3 --> S4["Resolve residuals"]
+    S4 --> R(["Review outcome M10.08-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `treasury.customer_receipt`.

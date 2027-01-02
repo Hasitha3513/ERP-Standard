@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M07.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Billing clerk"]) --> S0["Freeze period"]
+    S0 --> S1["Calculate fees"]
+    S1 --> S2["Issue invoice"]
+    S2 --> S3["Apply approved credits"]
+    S3 --> R(["Review outcome M07.03-A"])
+```
+
 ## Permissions
 
 Scope — Provider metadata for the selected tenant only. Permission prefix — `billing.provider_invoice`.

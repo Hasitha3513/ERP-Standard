@@ -1,5 +1,7 @@
 # M16 · Sri Lanka payroll
 
+[Mind map and use cases](#process-map) · [E2E journeys](../V2/README.md)
+
 [ERP index](../README.md) · [Common requirements](../Design/Rules.md)
 
 **Responsible roles** — Payroll officer / independent reviewer
@@ -43,3 +45,43 @@ A retroactive raise creates a delta with a reference to the original run.
 | M16.08 | [Final pay and gratuity](Final-pay-and-gratuity.md) | `final_pay`, `termination_line` | Payroll officer → HR and finance reviewer |
 | M16.09 | [Statutory remittances](Statutory-remittances.md) | `remittance`, `remittance_payment` | Payroll officer → Finance manager |
 | M16.10 | [Annual reconciliation and employee statements](Annual-reconciliation-and-employee-statements.md) | `pay_year_review`, `annual_total` | Payroll analyst → Payroll manager |
+
+## Process map
+
+[All journeys](../V2/README.md) · [Diagram guide](../V2/Model-Guide.md)
+
+```mermaid
+mindmap
+  root((Payroll))
+    M16.01 Salary structures
+    M16.02 Loans and deductions
+    M16.03 Variable pay and arrears
+    M16.04 APIT
+    M16.05 EPF and ETF
+    M16.06 Payroll processing
+    M16.07 Payslips and disbursement
+    M16.08 Final pay and gratuity
+    M16.09 Statutory remittances
+    M16.10 Annual reconciliation and employee statements
+```
+
+### Related end-to-end journeys
+
+- [55 · Hire to retire](../V2/55-Hire-to-retire.md)
+
+### Use cases
+
+Each row links to the full workflow, decision rule, permissions, data definitions and acceptance checks. The last column identifies the final workflow action. A held case remains open.
+
+| Use case | Operator → reviewer | Starting action | Final action |
+|---|---|---|---|
+| [UC-M16.01 · Salary structures](Salary-structures.md) | Payroll officer → Payroll manager | Define earnings and deductions | Activate contract terms |
+| [UC-M16.02 · Loans and deductions](Loans-and-deductions.md) | Payroll officer → Finance manager | Authorize loan | Close |
+| [UC-M16.03 · Variable pay and arrears](Variable-pay-and-arrears.md) | Payroll officer → Payroll manager | Load commissions and overtime | Authorize off-cycle or next run |
+| [UC-M16.04 · APIT](APIT.md) | Payroll tax officer → Tax reviewer | Verify declarations | Reconcile year totals |
+| [UC-M16.05 · EPF and ETF](EPF-and-ETF.md) | Payroll officer → Payroll manager | Validate scheme eligibility | Reconcile liability schedules |
+| [UC-M16.06 · Payroll processing](Payroll-processing.md) | Payroll processor → Payroll manager | Freeze inputs | Post accrual |
+| [UC-M16.07 · Payslips and disbursement](Payslips-and-disbursement.md) | Payroll officer → Payment releaser | Generate private payslips | Reissue failed lines |
+| [UC-M16.08 · Final pay and gratuity](Final-pay-and-gratuity.md) | Payroll officer → HR and finance reviewer | Verify service periods | Approve final run |
+| [UC-M16.09 · Statutory remittances](Statutory-remittances.md) | Payroll officer → Finance manager | Consolidate liabilities | Match acknowledgement |
+| [UC-M16.10 · Annual reconciliation and employee statements](Annual-reconciliation-and-employee-statements.md) | Payroll analyst → Payroll manager | Collect regular and off-cycle results | Release employee summaries |

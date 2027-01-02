@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M03.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Data steward"]) --> S0["Search duplicates"]
+    S0 --> S1["Verify identifiers"]
+    S1 --> S2["Assign customer or supplier roles"]
+    S2 --> S3["Publish addresses"]
+    S3 --> R(["Review outcome M03.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and permitted organizational scope. Permission prefix — `master_data.party`.

@@ -18,6 +18,20 @@
 
 **Business rule** — Record a separate disposition for existing stock, unfinished jobs and future orders.
 
+## V2 activity · UC-M34.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Change coordinator"]) --> S0["Request change"]
+    S0 --> S1["Identify stock, BOMs and open jobs"]
+    S1 --> S2["Estimate rework"]
+    S2 --> S3["Approve disposition"]
+    S3 --> S4["Verify completion"]
+    S4 --> R(["Review outcome M34.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `product_lifecycle.engineering_change`.

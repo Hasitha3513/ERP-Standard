@@ -18,6 +18,20 @@
 
 **Business rule** — Never interpret timeout as consent. Apply existing separation of duties to emergency substitutes.
 
+## V2 activity · UC-M04.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Process coordinator"]) --> S0["Detect missing route"]
+    S0 --> S1["Hold request"]
+    S1 --> S2["Identify eligible substitute"]
+    S2 --> S3["Record decision"]
+    S3 --> S4["Resume original revision"]
+    S4 --> R(["Review outcome M04.05-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant, narrowed to the organizational scope of the source record. Permission prefix — `workflow.process_exception`.

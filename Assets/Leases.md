@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M12.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Lease accountant"]) --> S0["Capture terms"]
+    S0 --> S1["Assess accounting policy"]
+    S1 --> S2["Build schedule"]
+    S2 --> S3["Recognize approved amounts"]
+    S3 --> S4["Reassess modifications"]
+    S4 --> R(["Review outcome M12.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `assets.lease`.

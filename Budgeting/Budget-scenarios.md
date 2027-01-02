@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M11.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Budget planner"]) --> S0["Collect department proposals"]
+    S0 --> S1["Compare operating and capital scenarios"]
+    S1 --> S2["Allocate periods"]
+    S2 --> S3["Approve baseline"]
+    S3 --> R(["Review outcome M11.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `budgeting.budget`.

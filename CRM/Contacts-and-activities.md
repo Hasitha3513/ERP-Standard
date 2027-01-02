@@ -20,6 +20,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M17.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Account executive"]) --> S0["Verify contact"]
+    S0 --> S1["Log meeting"]
+    S1 --> S2["Assign follow-up"]
+    S2 --> D{"Follow-up finished?"}
+    D -->|Yes| Y(["Complete"])
+    D -->|No| N(["Reschedule"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `crm.contact`.

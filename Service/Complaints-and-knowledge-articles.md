@@ -18,6 +18,20 @@
 
 **Business rule** — Publishing a reusable article requires separate review and removal of customer details.
 
+## V2 activity · UC-M29.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Service agent"]) --> S0["Acknowledge complaint"]
+    S0 --> S1["Investigate linked incidents"]
+    S1 --> S2["Agree remedy"]
+    S2 --> S3["Verify satisfaction"]
+    S3 --> S4["Publish sanitized learning"]
+    S4 --> R(["Review outcome M29.05-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `service.complaint`.

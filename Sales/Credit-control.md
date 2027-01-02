@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M18.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Credit analyst"]) --> S0["Calculate exposure"]
+    S0 --> S1["Check overdue items"]
+    S1 --> S2["Hold excess orders"]
+    S2 --> S3["Approve limited override"]
+    S3 --> R(["Review outcome M18.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `sales.credit_profile`.

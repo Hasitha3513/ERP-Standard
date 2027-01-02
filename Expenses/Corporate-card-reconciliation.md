@@ -18,6 +18,20 @@
 
 **Business rule** — Company-paid costs cannot generate another employee reimbursement. Restrict transaction descriptions.
 
+## V2 activity · UC-M13.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Cardholder"]) --> S0["Import masked transactions"]
+    S0 --> S1["Match claim receipts"]
+    S1 --> S2["Classify personal use"]
+    S2 --> S3["Dispute exceptions"]
+    S3 --> S4["Reconcile company payment"]
+    S4 --> R(["Review outcome M13.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `expenses.card_statement`.

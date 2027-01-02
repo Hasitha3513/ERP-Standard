@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M01.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Support lead"]) --> S0["Record ticket"]
+    S0 --> S1["Request minimal scope"]
+    S1 --> S2["Obtain consent"]
+    S2 --> S3["Start timed session"]
+    S3 --> S4["Revoke session"]
+    S4 --> R(["Review outcome M01.03-A"])
+```
+
 ## Permissions
 
 Scope — Provider metadata for the selected tenant only. Permission prefix — `platform.support_grant`.

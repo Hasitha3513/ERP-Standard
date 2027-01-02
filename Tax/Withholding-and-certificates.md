@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M09.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["AP tax officer"]) --> S0["Identify payment type"]
+    S0 --> S1["Resolve AIT or WHT treatment"]
+    S1 --> S2["Deduct approved amount"]
+    S2 --> S3["Issue certificate"]
+    S3 --> R(["Review outcome M09.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `tax.withholding`.

@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M09.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Tax analyst"]) --> S0["Confirm company applicability"]
+    S0 --> S1["Capture dated instrument"]
+    S1 --> S2["Test boundaries"]
+    S2 --> S3["Release rules"]
+    S3 --> R(["Review outcome M09.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `tax.tax_registration`.

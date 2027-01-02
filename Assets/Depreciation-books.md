@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M12.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Asset accountant"]) --> S0["Set book policy"]
+    S0 --> S1["Calculate eligible months"]
+    S1 --> S2["Review charges"]
+    S2 --> S3["Post period"]
+    S3 --> R(["Review outcome M12.02-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `assets.asset_book`.

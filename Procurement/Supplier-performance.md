@@ -17,6 +17,19 @@
 
 **Business rule** — Exclude cancelled lines from the eligible population. Keep missing evidence visible.
 
+## V2 activity · UC-M21.10
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Supplier analyst"]) --> S0["Define receipt cohort"]
+    S0 --> S1["Measure quality and delivery"]
+    S1 --> S2["Review exclusions"]
+    S2 --> S3["Agree corrective actions"]
+    S3 --> R(["Review outcome M21.10-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `procurement.supplier_review`.

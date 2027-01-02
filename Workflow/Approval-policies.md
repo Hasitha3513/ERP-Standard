@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M04.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Process designer"]) --> S0["Define trigger"]
+    S0 --> S1["Add approval levels"]
+    S1 --> S2["Simulate thresholds"]
+    S2 --> S3["Publish policy"]
+    S3 --> R(["Review outcome M04.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and permitted organizational scope. Permission prefix — `workflow.approval_policy`.

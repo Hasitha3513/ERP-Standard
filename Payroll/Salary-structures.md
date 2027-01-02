@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M16.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Payroll officer"]) --> S0["Define earnings and deductions"]
+    S0 --> S1["Assign dated values"]
+    S1 --> S2["Test calculation bases"]
+    S2 --> S3["Activate contract terms"]
+    S3 --> R(["Review outcome M16.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `payroll.pay_component`.

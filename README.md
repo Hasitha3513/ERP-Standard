@@ -1,4 +1,11 @@
-# Multi-tenant ERP · Sri Lanka
+# Multi-tenant ERP · Sri Lanka · v2.0
+
+**[V2 · ERP mind map සහ end-to-end ක්‍රියාවලි 21](V2/README.md)**
+
+- [Diagrams කියවන හැටි](V2/Model-Guide.md) · [ගෙවීමක් තහවුරු නොවුණු අවස්ථාවක්](V2/Walkthrough.md)
+- [තීරණ සහ algorithms](V2/Controls.md) · [Technology evaluation](V2/Technology.md) · [වෙනත් රටකට ගැළපීම](V2/Localization.md)
+
+Modules 39ක mind maps සහ submodules 256ක activity diagrams බලන්න පහළ directory එකෙන් module එක තෝරන්න. ගනුදෙනුවක් modules අතර ගමන් කරන හැටි බලන්න ඉහත V2 මාර්ගෝපදේශයෙන් පටන් ගන්න.
 
 **[ERP review · අලුත් modules 6 සහ submodules 64](Design/Coverage-Review.md)**
 

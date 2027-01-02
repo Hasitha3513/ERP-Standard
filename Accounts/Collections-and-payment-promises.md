@@ -18,6 +18,20 @@
 
 **Business rule** — Recalculate the collectible balance before each reminder. Apportion receipts to existing open items.
 
+## V2 activity · UC-M08.09
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Collections officer"]) --> S0["Identify overdue items"]
+    S0 --> S1["Exclude disputed balances"]
+    S1 --> S2["Issue approved reminders"]
+    S2 --> S3["Agree instalments"]
+    S3 --> S4["Monitor broken promises"]
+    S4 --> R(["Review outcome M08.09-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `accounts.collection_plan`.

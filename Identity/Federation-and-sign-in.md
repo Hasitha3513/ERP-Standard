@@ -20,6 +20,19 @@
 
 The operator maintains settings or investigates exceptions. Only the authenticated service writes machine events. Approvals apply to controlled changes and recovery actions.
 
+## V2 activity · UC-M02.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Security administrator"]) --> S0["Configure issuer"]
+    S0 --> S1["Validate callback"]
+    S1 --> S2["Verify identity and MFA"]
+    S2 --> S3["Resolve active membership"]
+    S3 --> R(["Review outcome M02.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and permitted organizational scope. Permission prefix — `identity.identity_provider`.

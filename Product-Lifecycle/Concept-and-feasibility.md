@@ -17,6 +17,19 @@
 
 **Business rule** — Keep rejected concepts searchable without creating saleable SKUs.
 
+## V2 activity · UC-M34.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Product analyst"]) --> S0["Capture customer need"]
+    S0 --> S1["Estimate demand and margin"]
+    S1 --> S2["Run prototype trial"]
+    S2 --> S3["Decide whether to proceed"]
+    S3 --> R(["Review outcome M34.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `product_lifecycle.concept`.

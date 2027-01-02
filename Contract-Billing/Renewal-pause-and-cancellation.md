@@ -18,6 +18,20 @@
 
 **Business rule** — Retain the original service history and avoid crediting an already refunded interval.
 
+## V2 activity · UC-M38.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Contract officer"]) --> S0["Review notice"]
+    S0 --> S1["Estimate remaining service and credits"]
+    S1 --> S2["Obtain acceptance"]
+    S2 --> S3["Apply dated amendment"]
+    S3 --> S4["Notify billing"]
+    S4 --> R(["Review outcome M38.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `contract_billing.contract_amendment`.

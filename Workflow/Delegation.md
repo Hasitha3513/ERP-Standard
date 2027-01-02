@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M04.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Role holder"]) --> S0["Nominate deputy"]
+    S0 --> S1["Check conflicts"]
+    S1 --> S2["Enable window"]
+    S2 --> S3["Expire automatically"]
+    S3 --> R(["Review outcome M04.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and permitted organizational scope. Permission prefix — `workflow.delegation`.

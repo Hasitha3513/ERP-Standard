@@ -17,6 +17,19 @@
 
 **Business rule** — Check overlapping bookings including inspection buffer. Keep deposit custody separate from usage charges.
 
+## V2 activity · UC-M36.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Rental coordinator"]) --> S0["Quote dates"]
+    S0 --> S1["Place expiring hold"]
+    S1 --> S2["Confirm deposit evidence"]
+    S2 --> S3["Commit reservation"]
+    S3 --> R(["Review outcome M36.02-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `rentals.rental_booking`.

@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M01.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Provider operator"]) --> S0["Verify owner domain"]
+    S0 --> S1["Reserve slug"]
+    S1 --> S2["Initialize storage and roles"]
+    S2 --> S3["Send activation invite"]
+    S3 --> R(["Review outcome M01.01-A"])
+```
+
 ## Permissions
 
 Scope — Provider registry. The tenant record is the root of its own partition. Permission prefix — `platform.tenant`.

@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M28.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Project employee"]) --> S0["Enter hours"]
+    S0 --> S1["Compare attendance"]
+    S1 --> S2["Review chargeability"]
+    S2 --> S3["Approve cost"]
+    S3 --> S4["Mark billed hours"]
+    S4 --> R(["Review outcome M28.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `projects.project_sheet`.

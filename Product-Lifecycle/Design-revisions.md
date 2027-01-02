@@ -17,6 +17,19 @@
 
 **Business rule** — Do not overlap active revisions for the same variant and application. Freeze documents on release.
 
+## V2 activity · UC-M34.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Design engineer"]) --> S0["Create design baseline"]
+    S0 --> S1["Attach drawings and specifications"]
+    S1 --> S2["Verify compatibility"]
+    S2 --> S3["Release revision"]
+    S3 --> R(["Review outcome M34.02-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `product_lifecycle.design_record`.

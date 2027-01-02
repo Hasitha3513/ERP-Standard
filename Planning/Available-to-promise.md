@@ -18,6 +18,20 @@
 
 **Business rule** — Count an inbound quantity only once across competing promises. Estimates cannot become firm without confirmation.
 
+## V2 activity · UC-M35.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Order planner"]) --> S0["Check free units"]
+    S0 --> S1["Inspect firm inbound dates"]
+    S1 --> S2["Offer split dates"]
+    S2 --> S3["Confirm customer choice"]
+    S3 --> S4["Reserve capacity"]
+    S4 --> R(["Review outcome M35.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `planning.promise_request`.

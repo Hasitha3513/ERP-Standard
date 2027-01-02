@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M24.09
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Fleet officer"]) --> S0["Record incident"]
+    S0 --> S1["Restrict vehicle"]
+    S1 --> S2["Notify responsible parties"]
+    S2 --> S3["Track claim"]
+    S3 --> S4["Confirm repair clearance"]
+    S4 --> R(["Review outcome M24.09-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `transport.fleet_incident`.

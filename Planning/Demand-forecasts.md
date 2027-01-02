@@ -18,6 +18,20 @@
 
 **Business rule** — Keep original predictions for accuracy review. An override of zero differs from a missing override.
 
+## V2 activity · UC-M35.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Demand planner"]) --> S0["Select historical demand"]
+    S0 --> S1["Flag promotions and lost sales"]
+    S1 --> S2["Estimate baseline"]
+    S2 --> S3["Review exceptions"]
+    S3 --> S4["Publish dated forecast"]
+    S4 --> R(["Review outcome M35.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `planning.demand_plan`.

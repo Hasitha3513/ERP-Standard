@@ -18,6 +18,20 @@
 
 **Business rule** — Prevent simultaneous over-redemption. The payment voucher reference must identify the same movement.
 
+## V2 activity · UC-M19.07
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Cashier"]) --> S0["Issue authorized value"]
+    S0 --> S1["Confirm payment"]
+    S1 --> S2["Redeem partially"]
+    S2 --> S3["Handle returns"]
+    S3 --> S4["Reconcile unused value"]
+    S4 --> R(["Review outcome M19.07-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `pos.stored_value`.

@@ -18,6 +18,20 @@
 
 **Business rule** — Do not allocate exclusive equipment twice. Preserve already completed work during rescheduling.
 
+## V2 activity · UC-M26.08
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Production scheduler"]) --> S0["Load released operations"]
+    S0 --> S1["Reserve setup and run time"]
+    S1 --> S2["Respect downtime"]
+    S2 --> S3["Sequence work"]
+    S3 --> S4["Replan exceptions"]
+    S4 --> R(["Review outcome M26.08-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `manufacturing.production_schedule`.

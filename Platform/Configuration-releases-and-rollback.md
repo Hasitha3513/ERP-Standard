@@ -18,6 +18,21 @@
 
 **Business rule** — Separate provider deployment authority from customer configuration consent. Rollback must preserve business records.
 
+## V2 activity · UC-M01.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Platform operator"]) --> S0["Prepare isolated preview"]
+    S0 --> S1["Compare tenant settings"]
+    S1 --> S2["Approve release window"]
+    S2 --> S3["Verify activation"]
+    S3 --> D{"Activation verified?"}
+    D -->|Yes| Y(["Keep approved release"])
+    D -->|No| N(["Restore compatible settings"])
+```
+
 ## Permissions
 
 Scope — Provider metadata for the target tenant only. Permission prefix — `platform.config_release`.

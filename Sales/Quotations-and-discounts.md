@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M18.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Sales representative"]) --> S0["Select price list"]
+    S0 --> S1["Add items"]
+    S1 --> S2["Apply permitted discounts"]
+    S2 --> S3["Approve exceptions"]
+    S3 --> S4["Issue revision"]
+    S4 --> R(["Review outcome M18.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `sales.quotation`.

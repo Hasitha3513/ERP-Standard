@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M14.09
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Line manager"]) --> S0["Agree goals"]
+    S0 --> S1["Record progress"]
+    S1 --> S2["Gather self-review"]
+    S2 --> S3["Moderate ratings"]
+    S3 --> S4["Acknowledge outcome"]
+    S4 --> R(["Review outcome M14.09-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `hr.appraisal`.

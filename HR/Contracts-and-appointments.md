@@ -21,6 +21,21 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M14.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["HR officer"]) --> S0["Verify accepted terms"]
+    S0 --> S1["Set effective assignment"]
+    S1 --> S2["Sign agreement"]
+    S2 --> S3["Schedule probation review"]
+    S3 --> D{"Extension agreed?"}
+    D -->|Yes| Y(["Renew"])
+    D -->|No| N(["End on agreed date"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `hr.employment`.

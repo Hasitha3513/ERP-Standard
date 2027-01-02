@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M27.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Quality officer"]) --> S0["Block affected stock"]
+    S0 --> S1["Trace consumed and shipped lots"]
+    S1 --> S2["Contact affected parties"]
+    S2 --> S3["Reconcile recovery"]
+    S3 --> R(["Review outcome M27.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `quality.recall`.

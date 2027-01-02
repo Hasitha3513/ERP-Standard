@@ -21,6 +21,20 @@
 
 The operator maintains settings or investigates exceptions. Only the authenticated service writes machine events. Approvals apply to controlled changes and recovery actions.
 
+## V2 activity · UC-M02.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Integration administrator"]) --> S0["Register workload"]
+    S0 --> S1["Grant narrow role"]
+    S1 --> S2["Issue key reference"]
+    S2 --> S3["Rotate"]
+    S3 --> S4["Disable"]
+    S4 --> R(["Review outcome M02.06-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and permitted organizational scope. Permission prefix — `identity.service_account`.

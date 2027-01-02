@@ -20,6 +20,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M22.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Allocation clerk"]) --> S0["Check usable stock"]
+    S0 --> S1["Allocate eligible lots"]
+    S1 --> S2["Confirm pick"]
+    S2 --> D{"Quantity issued?"}
+    D -->|Yes| Y(["Consume issued quantity"])
+    D -->|No| N(["Release cancelled quantity"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `inventory.reservation`.

@@ -18,6 +18,20 @@
 
 **Business rule** — Do not merge on name or phone alone. Preserve original issued names, bank verification and old IDs.
 
+## V2 activity · UC-M03.11
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Data steward"]) --> S0["Compare candidates"]
+    S0 --> S1["Inspect open documents"]
+    S1 --> S2["Verify identity"]
+    S2 --> S3["Approve aliases"]
+    S3 --> S4["Reconcile downstream references"]
+    S4 --> R(["Review outcome M03.11-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant, narrowed to the organizational scope of the source record. Permission prefix — `master_data.merge_case`.

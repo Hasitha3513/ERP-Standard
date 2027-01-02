@@ -17,6 +17,19 @@
 
 **Business rule** — Physical possession does not automatically mean company ownership. Determine settlement event from agreement.
 
+## V2 activity · UC-M22.08
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Stock controller"]) --> S0["Register owner"]
+    S0 --> S1["Receive into segregated stock"]
+    S1 --> S2["Record consumption or return"]
+    S2 --> S3["Reconcile owner statement"]
+    S3 --> R(["Review outcome M22.08-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `inventory.consignment`.

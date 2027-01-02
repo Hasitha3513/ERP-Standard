@@ -17,6 +17,19 @@
 
 **Business rule** — Recognition results are suggestions. Never treat extracted bank details as verified.
 
+## V2 activity · UC-M05.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Capture operator"]) --> S0["Scan incoming file"]
+    S0 --> S1["Suggest document type and values"]
+    S1 --> S2["Compare with original"]
+    S2 --> S3["Correct and route"]
+    S3 --> R(["Review outcome M05.05-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant, narrowed to the organizational scope of the source record. Permission prefix — `documents.capture_batch`.

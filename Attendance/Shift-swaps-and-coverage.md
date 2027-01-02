@@ -18,6 +18,20 @@
 
 **Business rule** — Keep the original roster if either consent is missing or payroll inputs are frozen.
 
+## V2 activity · UC-M15.07
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Roster coordinator"]) --> S0["Request exchange"]
+    S0 --> S1["Confirm both employees"]
+    S1 --> S2["Check skills and rest constraints"]
+    S2 --> S3["Approve"]
+    S3 --> S4["Publish roster change"]
+    S4 --> R(["Review outcome M15.07-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `attendance.shift_swap`.

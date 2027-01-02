@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M22.07
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Inventory planner"]) --> S0["Project available stock"]
+    S0 --> S1["Compare minimum"]
+    S1 --> S2["Round to order multiples"]
+    S2 --> S3["Release supply request"]
+    S3 --> R(["Review outcome M22.07-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `inventory.reorder_rule`.

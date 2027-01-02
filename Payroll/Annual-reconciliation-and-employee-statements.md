@@ -18,6 +18,20 @@
 
 **Business rule** — Use the employer and reporting year specified by reviewed local rules. Restrict employee-level detail.
 
+## V2 activity · UC-M16.10
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Payroll analyst"]) --> S0["Collect regular and off-cycle results"]
+    S0 --> S1["Match reversals"]
+    S1 --> S2["Reconcile statutory schedules"]
+    S2 --> S3["Review exceptions"]
+    S3 --> S4["Release employee summaries"]
+    S4 --> R(["Review outcome M16.10-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `payroll.pay_year_review`.

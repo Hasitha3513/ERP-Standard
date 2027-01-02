@@ -18,6 +18,20 @@
 
 **Business rule** — Do not allocate above the authorized envelope or start a dependent project before prerequisites are met.
 
+## V2 activity · UC-M39.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Portfolio planner"]) --> S0["Score initiatives"]
+    S0 --> S1["Resolve dependencies"]
+    S1 --> S2["Check funding and capacity"]
+    S2 --> S3["Approve sequence"]
+    S3 --> S4["Reassess changes"]
+    S4 --> R(["Review outcome M39.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `strategy.portfolio`.

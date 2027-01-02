@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M13.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Employee"]) --> S0["Attach evidence"]
+    S0 --> S1["Enter mileage or actual cost"]
+    S1 --> S2["Validate policy limits"]
+    S2 --> S3["Submit for review"]
+    S3 --> R(["Review outcome M13.02-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `expenses.expense_claim`.

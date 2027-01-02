@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M31.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Compliance officer"]) --> S0["Register obligation"]
+    S0 --> S1["Assign owner"]
+    S1 --> S2["Schedule evidence"]
+    S2 --> S3["Verify completion"]
+    S3 --> S4["Renew"]
+    S4 --> R(["Review outcome M31.02-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `compliance.obligation`.

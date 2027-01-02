@@ -20,6 +20,20 @@
 
 Require independent authorization before financial or stock effects. Lock the approved revision, reject stale requests and correct posted effects through a linked reversal.
 
+## V2 activity · UC-M10.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Treasury clerk"]) --> S0["Reserve instrument"]
+    S0 --> S1["Authorize transfer"]
+    S1 --> S2["Track clearing"]
+    S2 --> D{"Clearing confirmed?"}
+    D -->|Yes| Y(["Confirm"])
+    D -->|No| N(["Handle verified return"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `treasury.bank_transfer`.

@@ -1,5 +1,7 @@
 # M37 · Customer, supplier and employee self-service
 
+[Mind map and use cases](#process-map) · [E2E journeys](../V2/README.md)
+
 [ERP index](../README.md) · [Common requirements](../Design/Rules.md) · [Worked example](Field-Guide.md)
 
 **Responsible roles** — Portal administrator / business record owner
@@ -32,3 +34,31 @@ Two buyers share an email domain but represent different parties. Each sees only
 | M37.02 | [Customer self-service](Customer-self-service.md) | `customer_request`, `customer_reply` | Customer contact → Account owner |
 | M37.03 | [Supplier collaboration](Supplier-collaboration.md) | `supplier_submission`, `supplier_response` | Supplier representative → Buyer |
 | M37.04 | [Employee self-service](Employee-self-service.md) | `staff_request`, `staff_request_step` | Employee → HR reviewer |
+
+## Process map
+
+[All journeys](../V2/README.md) · [Diagram guide](../V2/Model-Guide.md)
+
+```mermaid
+mindmap
+  root((Portals))
+    M37.01 Delegated access
+    M37.02 Customer self-service
+    M37.03 Supplier collaboration
+    M37.04 Employee self-service
+```
+
+### Related end-to-end journeys
+
+- [20 · Case to resolution](../V2/20-Case-to-resolution.md)
+
+### Use cases
+
+Each row links to the full workflow, decision rule, permissions, data definitions and acceptance checks. The last column identifies the final workflow action. A held case remains open.
+
+| Use case | Operator → reviewer | Starting action | Final action |
+|---|---|---|---|
+| [UC-M37.01 · Delegated access](Delegated-access.md) | Access coordinator → Relationship owner | Verify identity | Revoke |
+| [UC-M37.02 · Customer self-service](Customer-self-service.md) | Customer contact → Account owner | Open own order | Review response |
+| [UC-M37.03 · Supplier collaboration](Supplier-collaboration.md) | Supplier representative → Buyer | Review own purchase order | Await buyer decision |
+| [UC-M37.04 · Employee self-service](Employee-self-service.md) | Employee → HR reviewer | Verify own employment | Notify employee |

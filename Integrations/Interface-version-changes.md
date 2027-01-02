@@ -18,6 +18,20 @@
 
 **Business rule** — Do not silently reinterpret a field. Preserve the previous version until affected consumers have a reviewed transition.
 
+## V2 activity · UC-M33.07
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Integration analyst"]) --> S0["Inventory consumers"]
+    S0 --> S1["Compare contract revisions"]
+    S1 --> S2["Review sample messages"]
+    S2 --> S3["Coordinate rollout"]
+    S3 --> S4["Retire prior format"]
+    S4 --> R(["Review outcome M33.07-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant, narrowed to the organizational scope of the source record. Permission prefix — `integrations.interface_release`.

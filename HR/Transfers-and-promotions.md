@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M14.08
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["HR officer"]) --> S0["Request transfer"]
+    S0 --> S1["Obtain releasing and receiving decisions"]
+    S1 --> S2["Schedule effective date"]
+    S2 --> S3["Update scope and payroll allocation"]
+    S3 --> R(["Review outcome M14.08-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `hr.staff_move`.

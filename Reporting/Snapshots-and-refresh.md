@@ -20,6 +20,19 @@
 
 The operator maintains settings or investigates exceptions. Only the authenticated service writes machine events. Approvals apply to controlled changes and recovery actions.
 
+## V2 activity · UC-M32.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Data operator"]) --> S0["Capture cutoff"]
+    S0 --> S1["Refresh sources"]
+    S1 --> S2["Validate completeness"]
+    S2 --> S3["Swap published snapshot"]
+    S3 --> R(["Review outcome M32.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `reporting.report_snapshot`.

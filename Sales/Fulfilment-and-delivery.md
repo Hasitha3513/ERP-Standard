@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M18.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Dispatch clerk"]) --> S0["Release pick"]
+    S0 --> S1["Verify pack"]
+    S1 --> S2["Handover goods"]
+    S2 --> S3["Record delivery outcome"]
+    S3 --> S4["Resolve shortage"]
+    S4 --> R(["Review outcome M18.05-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `sales.fulfilment`.

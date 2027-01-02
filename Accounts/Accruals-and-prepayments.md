@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M08.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["GL accountant"]) --> S0["Classify expense"]
+    S0 --> S1["Build period schedule"]
+    S1 --> S2["Approve releases"]
+    S2 --> S3["Post each period"]
+    S3 --> R(["Review outcome M08.05-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `accounts.deferral`.

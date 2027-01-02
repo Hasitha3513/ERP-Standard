@@ -18,6 +18,20 @@
 
 **Business rule** — Attribution across contributing projects must not exceed the verified result.
 
+## V2 activity · UC-M39.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Benefits analyst"]) --> S0["Capture actual result"]
+    S0 --> S1["Validate evidence"]
+    S1 --> S2["Allocate contribution"]
+    S2 --> S3["Review lessons"]
+    S3 --> S4["Schedule follow-up"]
+    S4 --> R(["Review outcome M39.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `strategy.benefit_review`.

@@ -17,6 +17,19 @@
 
 **Business rule** — A failed check must not overwrite the last known complete report. Display age and affected filters.
 
+## V2 activity · UC-M32.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["BI analyst"]) --> S0["Map sources and transformations"]
+    S0 --> S1["Compare totals and freshness"]
+    S1 --> S2["Quarantine failed refresh"]
+    S2 --> S3["Publish validated version"]
+    S3 --> R(["Review outcome M32.05-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `reporting.lineage_review`.

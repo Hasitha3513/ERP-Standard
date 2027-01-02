@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M03.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Company administrator"]) --> S0["Verify registration"]
+    S0 --> S1["Create company"]
+    S1 --> S2["Assign branches"]
+    S2 --> S3["Activate local calendar"]
+    S3 --> R(["Review outcome M03.01-A"])
+```
+
 ## Permissions
 
 Scope — Tenant company directory. Limit each record and its branches to explicitly authorized companies. Permission prefix — `master_data.company`.

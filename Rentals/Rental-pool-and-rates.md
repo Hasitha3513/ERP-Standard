@@ -17,6 +17,19 @@
 
 **Business rule** — Exclude sold, blocked and unverified assets. Preserve the accepted rate revision.
 
+## V2 activity · UC-M36.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Rental clerk"]) --> S0["Check title and eligibility"]
+    S0 --> S1["Define rate bands"]
+    S1 --> S2["Set turnaround"]
+    S2 --> S3["Publish availability"]
+    S3 --> R(["Review outcome M36.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `rentals.rental_item`.

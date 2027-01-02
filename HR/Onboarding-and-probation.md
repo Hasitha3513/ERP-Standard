@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M14.07
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["HR coordinator"]) --> S0["Prepare equipment"]
+    S0 --> S1["Assign applications"]
+    S1 --> S2["Confirm induction"]
+    S2 --> S3["Review probation"]
+    S3 --> S4["Record decision"]
+    S4 --> R(["Review outcome M14.07-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `hr.onboarding`.

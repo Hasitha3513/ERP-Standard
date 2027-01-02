@@ -18,6 +18,20 @@
 
 **Business rule** — Supplier confirmation cannot change buyer terms, create a warehouse receipt or authorize payment.
 
+## V2 activity · UC-M37.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Supplier representative"]) --> S0["Review own purchase order"]
+    S0 --> S1["Confirm lines"]
+    S1 --> S2["Propose delivery dates"]
+    S2 --> S3["Submit evidence"]
+    S3 --> S4["Await buyer decision"]
+    S4 --> R(["Review outcome M37.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `portals.supplier_submission`.

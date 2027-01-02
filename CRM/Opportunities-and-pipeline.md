@@ -20,6 +20,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M17.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Sales representative"]) --> S0["Estimate value"]
+    S0 --> S1["Advance stage"]
+    S1 --> S2["Prepare proposal"]
+    S2 --> D{"Customer accepted?"}
+    D -->|Yes| Y(["Mark won"])
+    D -->|No| N(["Record loss reason"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `crm.opportunity`.

@@ -18,6 +18,20 @@
 
 **Business rule** — A failed device requires review of measurements since the last confirmed valid check.
 
+## V2 activity · UC-M27.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Quality technician"]) --> S0["Identify measuring device"]
+    S0 --> S1["Schedule verification"]
+    S1 --> S2["Capture result"]
+    S2 --> S3["Restrict failed instruments"]
+    S3 --> S4["Review affected inspections"]
+    S4 --> R(["Review outcome M27.05-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `quality.instrument`.

@@ -18,6 +18,20 @@
 
 **Business rule** — Collect only necessary dependant details. Use dated approved elections for payroll deductions.
 
+## V2 activity · UC-M14.14
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Benefits officer"]) --> S0["Check eligibility"]
+    S0 --> S1["Record employee election"]
+    S1 --> S2["Verify supporting documents"]
+    S2 --> S3["Notify payroll"]
+    S3 --> S4["End coverage"]
+    S4 --> R(["Review outcome M14.14-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `hr.benefit_plan`.

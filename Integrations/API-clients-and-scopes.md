@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M33.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Integration developer"]) --> S0["Register client"]
+    S0 --> S1["Approve endpoints"]
+    S1 --> S2["Bind tenant and scopes"]
+    S2 --> S3["Test throttling"]
+    S3 --> S4["Activate"]
+    S4 --> R(["Review outcome M33.01-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and permitted organizational scope. Permission prefix — `integrations.api_client`.

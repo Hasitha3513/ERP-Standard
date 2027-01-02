@@ -21,6 +21,20 @@
 
 Require independent authorization before financial or stock effects. Lock the approved revision, reject stale requests and correct posted effects through a linked reversal.
 
+## V2 activity · UC-M19.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Cashier"]) --> S0["Locate original receipt"]
+    S0 --> S1["Verify eligible lines"]
+    S1 --> S2["Authorize reversal"]
+    S2 --> S3["Return funds"]
+    S3 --> S4["Update stock"]
+    S4 --> R(["Review outcome M19.05-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `pos.pos_refund`.

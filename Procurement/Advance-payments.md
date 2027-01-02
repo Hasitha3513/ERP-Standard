@@ -18,6 +18,20 @@
 
 **Business rule** — Never clear more than the verified unused advance. Reconcile to actual supplier payment.
 
+## V2 activity · UC-M21.11
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["AP officer"]) --> S0["Verify terms"]
+    S0 --> S1["Approve advance"]
+    S1 --> S2["Confirm transfer"]
+    S2 --> S3["Offset matched bills"]
+    S3 --> S4["Recover excess"]
+    S4 --> R(["Review outcome M21.11-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `procurement.supplier_advance`.

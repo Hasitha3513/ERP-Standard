@@ -18,6 +18,20 @@
 
 **Business rule** — Keep employee commission and customer rebates separate. Send approved employee components to Payroll once.
 
+## V2 activity · UC-M18.08
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Sales analyst"]) --> S0["Select eligible sale or collection"]
+    S0 --> S1["Apply thresholds"]
+    S1 --> S2["Deduct linked returns"]
+    S2 --> S3["Authorize settlement"]
+    S3 --> S4["Reconcile payout"]
+    S4 --> R(["Review outcome M18.08-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `sales.incentive_plan`.

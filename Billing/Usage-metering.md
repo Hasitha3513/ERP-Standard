@@ -20,6 +20,19 @@
 
 The operator maintains settings or investigates exceptions. Only the authenticated service writes machine events. Approvals apply to controlled changes and recovery actions.
 
+## V2 activity · UC-M07.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Metering analyst"]) --> S0["Collect usage"]
+    S0 --> S1["Deduplicate sample"]
+    S1 --> S2["Aggregate period"]
+    S2 --> S3["Apply allowance"]
+    S3 --> R(["Review outcome M07.02-A"])
+```
+
 ## Permissions
 
 Scope — Provider metadata for the selected tenant only. Permission prefix — `billing.meter`.

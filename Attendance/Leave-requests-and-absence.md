@@ -21,6 +21,21 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M15.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Employee"]) --> S0["Request time off"]
+    S0 --> S1["Check roster and entitlement"]
+    S1 --> S2["Reserve balance"]
+    S2 --> S3["Decide request"]
+    S3 --> D{"Approved?"}
+    D -->|Yes| Y(["Apply leave"])
+    D -->|No| N(["Release reservation"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `attendance.leave_request`.

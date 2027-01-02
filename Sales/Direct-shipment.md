@@ -17,6 +17,19 @@
 
 **Business rule** — Do not create a fictitious local warehouse receipt. Review ownership and cost recognition under contract.
 
+## V2 activity · UC-M18.09
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Order coordinator"]) --> S0["Link customer demand to supplier order"]
+    S0 --> S1["Confirm direct destination"]
+    S1 --> S2["Verify acceptance"]
+    S2 --> S3["Match billing evidence"]
+    S3 --> R(["Review outcome M18.09-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `sales.direct_order`.

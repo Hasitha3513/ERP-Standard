@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M23.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Count planner"]) --> S0["Rank bins"]
+    S0 --> S1["Schedule repeat counts"]
+    S1 --> S2["Assign counter"]
+    S2 --> S3["Verify completion"]
+    S3 --> S4["Reset due date"]
+    S4 --> R(["Review outcome M23.06-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `warehouse.cycle_plan`.

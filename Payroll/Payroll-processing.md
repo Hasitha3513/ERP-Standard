@@ -21,6 +21,20 @@
 
 Require independent authorization before financial or stock effects. Lock the approved revision, reject stale requests and correct posted effects through a linked reversal.
 
+## V2 activity · UC-M16.06
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Payroll processor"]) --> S0["Freeze inputs"]
+    S0 --> S1["Calculate employee results"]
+    S1 --> S2["Inspect outliers"]
+    S2 --> S3["Approve totals"]
+    S3 --> S4["Post accrual"]
+    S4 --> R(["Review outcome M16.06-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `payroll.pay_run`.

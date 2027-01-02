@@ -20,6 +20,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M26.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Shop floor operator"]) --> S0["Report good units"]
+    S0 --> S1["Separate co-products and scrap"]
+    S1 --> S2["Inspect lots"]
+    S2 --> D{"Inspection passed?"}
+    D -->|Yes| Y(["Release"])
+    D -->|No| N(["Route to disposition review"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `manufacturing.production_batch`.

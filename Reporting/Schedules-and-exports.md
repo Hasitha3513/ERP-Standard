@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M32.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Report scheduler"]) --> S0["Resolve schedule"]
+    S0 --> S1["Recheck recipient grants"]
+    S1 --> S2["Render scoped data"]
+    S2 --> S3["Deliver expiring link"]
+    S3 --> S4["Purge output"]
+    S4 --> R(["Review outcome M32.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `reporting.report_schedule`.

@@ -21,6 +21,20 @@
 
 Require independent authorization before financial or stock effects. Lock the approved revision, reject stale requests and correct posted effects through a linked reversal.
 
+## V2 activity · UC-M10.03
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Payment maker"]) --> S0["Select due items"]
+    S0 --> S1["Verify payees"]
+    S1 --> S2["Authorize frozen total"]
+    S2 --> S3["Transmit"]
+    S3 --> S4["Reconcile line outcomes"]
+    S4 --> R(["Review outcome M10.03-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `treasury.payment_batch`.

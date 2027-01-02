@@ -22,6 +22,21 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M08.07
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Group accountant"]) --> S0["Authorize company scope"]
+    S0 --> S1["Map local balances"]
+    S1 --> S2["Translate"]
+    S2 --> S3["Match reciprocal balances"]
+    S3 --> S4["Eliminate"]
+    S4 --> S5["Consolidate"]
+    S5 --> R(["Review outcome M08.07-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and permitted organizational scope. Permission prefix — `accounts.consolidation`.

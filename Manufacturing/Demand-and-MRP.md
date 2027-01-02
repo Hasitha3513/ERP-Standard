@@ -20,6 +20,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M26.01
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Production planner"]) --> S0["Combine forecasts and firm orders"]
+    S0 --> S1["Explode material demand"]
+    S1 --> S2["Net available supply"]
+    S2 --> D{"Buy from supplier?"}
+    D -->|Yes| Y(["Suggest purchase"])
+    D -->|No| N(["Suggest production"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `manufacturing.mrp_run`.

@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M26.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Production engineer"]) --> S0["Define batch yield"]
+    S0 --> S1["Add components"]
+    S1 --> S2["Check nested recipes"]
+    S2 --> S3["Approve effective revision"]
+    S3 --> R(["Review outcome M26.02-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `manufacturing.bom`.

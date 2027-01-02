@@ -21,6 +21,20 @@
 
 Require independent authorization before financial or stock effects. Lock the approved revision, reject stale requests and correct posted effects through a linked reversal.
 
+## V2 activity · UC-M16.07
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Payroll officer"]) --> S0["Generate private payslips"]
+    S0 --> S1["Match batch total"]
+    S1 --> S2["Authorize release"]
+    S2 --> S3["Confirm settlements"]
+    S3 --> S4["Reissue failed lines"]
+    S4 --> R(["Review outcome M16.07-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `payroll.pay_distribution`.

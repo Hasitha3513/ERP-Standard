@@ -22,6 +22,21 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M14.13
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["HR officer"]) --> S0["Record notice"]
+    S0 --> S1["Plan handover"]
+    S1 --> S2["Recover assets"]
+    S2 --> S3["Notify payroll"]
+    S3 --> S4["Revoke access on exit"]
+    S4 --> S5["Archive"]
+    S5 --> R(["Review outcome M14.13-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `hr.separation`.

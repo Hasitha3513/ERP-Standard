@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M28.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Project planner"]) --> S0["Break project into tasks"]
+    S0 --> S1["Sequence milestones"]
+    S1 --> S2["Book team"]
+    S2 --> S3["Update progress"]
+    S3 --> R(["Review outcome M28.02-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `projects.project_task`.

@@ -20,6 +20,19 @@
 
 The operator maintains settings or investigates exceptions. Only the authenticated service writes machine events. Approvals apply to controlled changes and recovery actions.
 
+## V2 activity · UC-M33.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Integration operator"]) --> S0["Map bank or clock identifiers"]
+    S0 --> S1["Fetch incremental records"]
+    S1 --> S2["Validate counts"]
+    S2 --> S3["Acknowledge durable ingest"]
+    S3 --> R(["Review outcome M33.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and permitted organizational scope. Permission prefix — `integrations.adapter`.

@@ -17,6 +17,20 @@
 
 **Business rule** — Distinguish estimates from balance removal and preserve original debt and subsequent recoveries.
 
+## V2 activity · UC-M08.10
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Credit analyst"]) --> S0["Review exposure"]
+    S0 --> S1["Estimate allowance under approved policy"]
+    S1 --> S2["Authorize adjustment"]
+    S2 --> D{"Recovery confirmed?"}
+    D -->|Yes| Y(["Record recovery"])
+    D -->|No| N(["Track authorized write-off"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `accounts.debt_assessment`.

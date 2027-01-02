@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M24.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Dispatcher"]) --> S0["Reserve available crew and vehicle"]
+    S0 --> S1["Scan load"]
+    S1 --> S2["Check capacity"]
+    S2 --> S3["Dispatch"]
+    S3 --> S4["Reconcile trip"]
+    S4 --> R(["Review outcome M24.04-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `transport.trip`.

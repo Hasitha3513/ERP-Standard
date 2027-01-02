@@ -17,6 +17,19 @@
 
 **Business rule** — Record assumptions and dependencies. Proposal approval alone cannot increase spending authority.
 
+## V2 activity · UC-M39.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Business sponsor"]) --> S0["Define business case"]
+    S0 --> S1["Compare alternatives and inaction"]
+    S1 --> S2["Challenge assumptions"]
+    S2 --> S3["Decide funding route"]
+    S3 --> R(["Review outcome M39.02-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `strategy.investment`.

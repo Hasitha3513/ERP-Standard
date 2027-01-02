@@ -20,6 +20,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M07.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Collections agent"]) --> S0["Notify overdue account"]
+    S0 --> S1["Reconcile payment"]
+    S1 --> S2["Evaluate grace period"]
+    S2 --> D{"Paid and otherwise eligible?"}
+    D -->|Yes| Y(["Restore access"])
+    D -->|No| N(["Review restrictions under grace policy"])
+```
+
 ## Permissions
 
 Scope — Provider metadata for the selected tenant only. Permission prefix — `billing.collection_case`.

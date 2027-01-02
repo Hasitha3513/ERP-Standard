@@ -21,6 +21,20 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M26.07
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Cost accountant"]) --> S0["Collect materials and labour"]
+    S0 --> S1["Apply overhead"]
+    S1 --> S2["Value output"]
+    S2 --> S3["Reconcile WIP"]
+    S3 --> S4["Post variances"]
+    S4 --> R(["Review outcome M26.07-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `manufacturing.job_cost`.

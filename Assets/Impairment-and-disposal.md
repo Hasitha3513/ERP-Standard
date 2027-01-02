@@ -21,6 +21,21 @@
 
 Require independent authorization before financial or stock effects. Lock the approved revision, reject stale requests and correct posted effects through a linked reversal.
 
+## V2 activity · UC-M12.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Asset accountant"]) --> S0["Assess evidence"]
+    S0 --> S1["Compare book value"]
+    S1 --> S2["Approve write-down or disposal"]
+    S2 --> S3["Post adjustments"]
+    S3 --> D{"Disposal completed?"}
+    D -->|Yes| Y(["Retire asset"])
+    D -->|No| N(["Maintain active book"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `assets.asset_event`.

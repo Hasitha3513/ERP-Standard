@@ -18,6 +18,21 @@
 
 **Business rule** — A disputed charge stays separate from confirmed amounts. Restore availability only after release.
 
+## V2 activity · UC-M36.04
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Returns inspector"]) --> S0["Check serial and accessories"]
+    S0 --> S1["Compare condition"]
+    S1 --> S2["Hold damaged items"]
+    S2 --> S3["Approve charges"]
+    S3 --> D{"Deposit exceeds charges?"}
+    D -->|Yes| Y(["Refund excess"])
+    D -->|No| N(["Collect any remaining amount"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `rentals.rental_return`.

@@ -18,6 +18,20 @@
 
 **Business rule** — Invoice and cash dates alone do not prove completion. Apply the approved reporting framework and contract terms.
 
+## V2 activity · UC-M08.11
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Revenue accountant"]) --> S0["Identify obligations"]
+    S0 --> S1["Allocate reviewed consideration"]
+    S1 --> S2["Verify delivery or elapsed service"]
+    S2 --> S3["Release eligible amount"]
+    S3 --> S4["Reconcile"]
+    S4 --> R(["Review outcome M08.11-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `accounts.revenue_plan`.

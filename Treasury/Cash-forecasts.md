@@ -20,6 +20,19 @@
 
 The operator owns the request. Route exceptions and policy-controlled decisions to the reviewer. Returned items need a reason and a new revision before resubmission.
 
+## V2 activity · UC-M10.07
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Treasury analyst"]) --> S0["Load open balances"]
+    S0 --> S1["Add committed and expected flows"]
+    S1 --> S2["Apply scenario"]
+    S2 --> S3["Publish cash gaps"]
+    S3 --> R(["Review outcome M10.07-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, narrowed to authorized branches where applicable. Permission prefix — `treasury.cash_forecast`.

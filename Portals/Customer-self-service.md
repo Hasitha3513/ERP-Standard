@@ -17,6 +17,19 @@
 
 **Business rule** — Expose only released customer-facing evidence. Exclude cost, other parties and internal case notes.
 
+## V2 activity · UC-M37.02
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Customer contact"]) --> S0["Open own order"]
+    S0 --> S1["View released invoices and tracking"]
+    S1 --> S2["Raise dispute or return"]
+    S2 --> S3["Review response"]
+    S3 --> R(["Review outcome M37.02-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `portals.customer_request`.

@@ -17,6 +17,19 @@
 
 **Business rule** — Do not infer external clearance from a corrected internal record.
 
+## V2 activity · UC-M30.05
+
+[Module map](README.md#process-map) · [Decision controls](../V2/Controls.md)
+
+```mermaid
+flowchart TD
+    A(["Trade officer"]) --> S0["Compare packing list, invoice and shipment evidence"]
+    S0 --> S1["Identify mismatch"]
+    S1 --> S2["Request corrected evidence"]
+    S2 --> S3["Record clearance decision"]
+    S3 --> R(["Review outcome M30.05-A"])
+```
+
 ## Permissions
 
 Scope — Selected tenant and company, limited to authorized branches and assignments. Permission prefix — `trade.trade_discrepancy`.
