@@ -80,7 +80,7 @@ The [Microsoft business process catalogue](https://learn.microsoft.com/en-us/dyn
 ## Questions before selecting an industry package
 
 - Which legal company owns each agreement, asset, stock quantity, bank account and payroll responsibility? Confirm company boundaries before consolidating.
-- Which industries require specialized operations beyond the [14 discovery plans](../Industries/README.md)? Hotel reservations, clinical processes, student management and agricultural production require further industry design when selected.
+- Which industries require specialized operations beyond the [V3 industry profiles](../Industries/README.md)? Hotel reservations, clinical processes, student management and agricultural production require further industry design when selected.
 - Which parts need formal local review? Confirm current reporting framework, taxes, employment rules, privacy obligations and sector requirements using the [Sri Lanka register](../Sri-Lanka/README.md).
 - Which modules can be disabled? Agree the alternative evidence and accountable owner using [handoff rules](../Resources/Ownership.md). No cross-module reference by itself makes that whole module mandatory.
 - Which result is verified? The links, definitions and examples are documentation. Role enforcement, accounting behavior, report correctness, performance and recovery remain future acceptance work.

@@ -27,4 +27,4 @@ Sri Lanka remains the only scoped operating jurisdiction. The following is a way
 
 ## Coverage still requiring discovery
 
-The [14 industry outlines](../Industries/README.md) identify candidate extensions. A hospital's clinical decisions, a university's academic rules, a financial institution's regulated products and a manufacturer's safety-critical production controls require their own process owners and evidence. Reuse the business core only after testing the domain's exceptions and legal obligations.
+The [V3 industry profiles](../Industries/README.md) identify candidate extensions. A hospital's clinical decisions, a university's academic rules, a financial institution's regulated products and a manufacturer's safety-critical production controls require their own process owners and evidence. Reuse the business core only after testing the domain's exceptions and legal obligations.

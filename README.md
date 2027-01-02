@@ -1,4 +1,11 @@
-# Multi-tenant ERP · Sri Lanka · v2.0
+# Multi-tenant ERP · Sri Lanka · V3.0
+
+**[V3.0 මාර්ගෝපදේශය](V3/README.md) · [Industries 60](Industries/README.md) · [Industry submodules 180](V3/Submodules.md)**
+
+ඔබේ ව්‍යාපාරයට ගැළපෙන industry එක තෝරන්න. එහි README එකෙන් workflows, algorithms, diagrams සහ පරීක්ෂණ වෙත යන්න. පොදු ERP modules 39 සහ submodules 256 පෙර පරිදිම භාවිත කරන්න පුළුවන්.
+
+[ක්ෂේත්‍ර කිහිපයක් සම්බන්ධ කරන හැටි](V3/Combinations.md) · [Core module mapping](V3/Reuse.md) · [Industry KPIs](V3/Metrics.md) · [Coverage limits](V3/Scope.md)
+
 
 **[V2 · ERP mind map සහ end-to-end ක්‍රියාවලි 21](V2/README.md)**
 
@@ -16,10 +23,10 @@ Modules 39ක mind maps සහ submodules 256ක activity diagrams බලන්�
 **[සිංහල මාර්ගෝපදේශය සහ Reference Library](Resources/README.md)**
 
 - [ERP වචනවල තේරුම](Resources/Glossary.md) · [ගණන් සහිත සම්පූර්ණ ගනුදෙනුවක්](Resources/Trading-Example.md)
-- [Modules 39ට ප්‍රායෝගික උදාහරණ](Resources/Module-Examples.md) · [Industries 14ට අවශ්‍ය ප්‍රශ්න](Resources/Industry-Questions.md)
+- [Modules 39ට ප්‍රායෝගික උදාහරණ](Resources/Module-Examples.md) · [මුල් industries 14 සඳහා workshop ප්‍රශ්න](Resources/Industry-Questions.md)
 - [නැවත භාවිත කළ හැකි templates](Resources/Templates.md) · [Developer කෙනෙකුට අවශ්‍යතා භාරදීම](Resources/Handoff.md)
 
-## Submodule specifications
+## Core submodule specifications
 
 Modules 39 ඇතුළේ submodules 256කට වෙනම Markdown files තියෙනවා. පහළ module directory එකෙන් folder එකක් තෝරලා එහි **Submodule specifications** වගුව බලන්න.
 

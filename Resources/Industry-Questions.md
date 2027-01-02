@@ -1,4 +1,6 @@
-# Industry discovery cards
+# Industry discovery cards · original 14 pilots
+
+[Browse the 60 V3 profiles](../Industries/README.md) for additional sector workflows, algorithms and acceptance exercises.
 
 [Reference library](README.md) · [Industry plans](../Industries/README.md)
 

@@ -2,7 +2,7 @@
 
 **[ERP review · අලුත් modules 6 සහ submodules 64](../Design/Coverage-Review.md)**
 
-[ප්‍රධාන ලේඛනය](../README.md) · [Modules 39 සඳහා උදාහරණ](Module-Examples.md) · [Industries 14](Industry-Questions.md)
+[ප්‍රධාන ලේඛනය](../README.md) · [Modules 39 සඳහා උදාහරණ](Module-Examples.md) · [Industries 60](../Industries/README.md) · [Original 14 workshops](Industry-Questions.md)
 
 මේ ලේඛනවල අරමුණ අනාගතයේ ERP එක සැලසුම් කරන කණ්ඩායමට එකම ව්‍යාපාරික ක්‍රියාවලිය ගැන එකම අවබෝධයක් ලබා දීමයි. උදාහරණවල මුදල්, දින සහ approval limits අදාළ සමාගම තහවුරු කළ නීති ලෙස භාවිත කරන්න එපා.
 
